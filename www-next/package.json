@@ -109,5 +109,8 @@
     "tailwindcss": "^3.4.1",
     "typechain": "^8.1.0",
     "typescript": "^5.4.5"
+  },
+  "resolutions": {
+    "@upstash/redis": "1.41.1"
   }
 }
